@@ -5,7 +5,7 @@ using Backend.Persistence;
 using Backend.Common.Contracts.Dtos;
 using Backend.Persistence.Models;
 
-namespace Backend.UserRegistrationsWizard.Server.Controllers
+namespace Backend.UserRegistrationWizard.Server.Controllers
 {
     /// <summary>
     /// API controller for handling user registration.

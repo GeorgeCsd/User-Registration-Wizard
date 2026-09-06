@@ -2,7 +2,7 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using Backend.Persistence.Models;
 
-namespace Backend.UserRegistrationsWizard.Server.Controllers
+namespace Backend.UserRegistrationWizard.Server.Controllers
 {
 
     /// <summary>

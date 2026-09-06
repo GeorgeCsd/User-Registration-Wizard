@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UserRegistrWizard.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2fe3b3c58cd1718702f580b47273783351817bf7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9e76dcdcc32b86cf630b110437a4f0601002e032")]
 [assembly: System.Reflection.AssemblyProductAttribute("UserRegistrWizard.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UserRegistrWizard.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

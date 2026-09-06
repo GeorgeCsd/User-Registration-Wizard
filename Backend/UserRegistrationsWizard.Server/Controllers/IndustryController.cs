@@ -5,7 +5,7 @@ using Backend.Persistence.Models;
 using System.Linq;
 using Backend.Common.Contracts.Dtos;
 
-namespace Backend.UserRegistrationsWizard.Server.Controllers
+namespace Backend.UserRegistrationWizard.Server.Controllers
 {
 
     /// <summary>

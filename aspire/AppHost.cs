@@ -6,7 +6,7 @@ using Aspire;
 var builder = DistributedApplication.CreateBuilder(args);
 
 // Add PostgreSQL database service named "db" and a database within it called "appdata".
-var postgres = builder.AddPostgres("db").AddDatabase("registerwizard");
+var postgres = builder.AddPostgres("db").AddDatabase("appUsers");
 
 // Migrations project (runs dotnet-ef against the Data project)
 var migrations = builder.AddProject("migrations", "../Backend/Persistence/Persistence.csproj")
@@ -22,8 +22,11 @@ var service = builder.AddProject("service", "../Backend/UserRegistrationsWizard.
     .WithReference(postgres);
 
 // Frontend (Angular) - references the API
-var frontend = builder.AddViteApp("frontend", "../frontend")
+var frontend = builder.AddViteApp("frontend", "../Frontend")
     .WithHttpEndpoint(env: "PORT")
     .WithReference(api);
+
+// When running under Aspire, the DB host will be the service name 'db'.
+// Ensure connection strings in the API use the environment-provided host when deployed by Aspire.
 
 builder.Build().Run();

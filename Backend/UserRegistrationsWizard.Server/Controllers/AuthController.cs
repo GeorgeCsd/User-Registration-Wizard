@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 using Backend.Persistence.Models;
 using Backend.Common.Contracts.Dtos;
 
-namespace Backend.UserRegistrationsWizard.Server.Controllers
+namespace Backend.UserRegistrationWizard.Server.Controllers
 {
     /// <summary>
     /// API controller for authentication operations.
