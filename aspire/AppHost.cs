@@ -1,6 +1,5 @@
 // AppHost.cs - Aspire distributed application model
 // See: https://aspire.dev/
-
 using Aspire;
 
 var builder = DistributedApplication.CreateBuilder(args);
@@ -8,7 +7,7 @@ var builder = DistributedApplication.CreateBuilder(args);
 // Add PostgreSQL database service named "db" and a database within it called "appdata".
 var postgres = builder.AddPostgres("db").AddDatabase("appUsers");
 
-// Migrations project (runs dotnet-ef against the Data project)
+// Persistence project; the API applies migrations and seeds industries during startup.
 var migrations = builder.AddProject("migrations", "../Backend/Persistence/Persistence.csproj")
     .WithReference(postgres);
 
@@ -23,7 +22,7 @@ var service = builder.AddProject("service", "../Backend/UserRegistrationsWizard.
 
 // Frontend (Angular) - references the API
 var frontend = builder.AddViteApp("frontend", "../Frontend")
-    .WithHttpEndpoint(env: "PORT")
+    .WithHttpEndpoint(env: "PORT", targetPort: 4200, path: "/register")
     .WithReference(api);
 
 // When running under Aspire, the DB host will be the service name 'db'.

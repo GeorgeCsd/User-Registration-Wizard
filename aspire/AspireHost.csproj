@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <!-- Aspire is primarily CLI-driven; include this project as a host model file for the Aspire CLI. -->
-    <ProjectReference Include="..\aspire\AspireShim\AspireShim.csproj" />
+    <ProjectReference Include="AspireShim.csproj" />
   </ItemGroup>
 
   <!-- Exclude AspireShim source files from this project's implicit Compile items.

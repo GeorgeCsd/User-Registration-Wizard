@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Include shared helpers located in ../Helpers -->
+    <Compile Include="..\Helpers\**\*.cs" />
+  </ItemGroup>
+
+  <!-- Exclude AppHost (top-level statements) and other host-only files from this library project -->
+  <ItemGroup>
+    <Compile Remove="AppHost.cs" />
+  </ItemGroup>
+
+</Project>

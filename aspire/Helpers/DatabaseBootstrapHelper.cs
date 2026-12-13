@@ -12,36 +12,7 @@ internal static class DatabaseBootstrapHelper
     public const string DefaultDatabaseName = "appUsers";
     public const int DefaultDatabasePort = 5432;
 
-    /// <summary>
-    /// Get the database name to use. If not run mode, return the default name.
-    /// Otherwise try to infer from the repository; fall back to default.
-    /// </summary>
-    public static string GetDatabaseName(bool isRunMode)
-    {
-        if (!isRunMode)
-            return DefaultDatabaseName;
-
-        try
-        {
-            var repoRoot = FindRepositoryRoot(Directory.GetCurrentDirectory());
-            if (repoRoot is null)
-                return DefaultDatabaseName;
-
-            // Try to find a Persistence project and use its folder name as a hint
-            var persistenceProj = Directory.EnumerateFiles(repoRoot, "*Persistence*.csproj", SearchOption.AllDirectories).FirstOrDefault();
-            if (persistenceProj is not null)
-            {
-                var dirName = new DirectoryInfo(Path.GetDirectoryName(persistenceProj)!).Name;
-                return dirName + "_db"; // simple derivation to avoid collisions
-            }
-
-            return DefaultDatabaseName;
-        }
-        catch
-        {
-            return DefaultDatabaseName;
-        }
-    }
+    public static string GetDatabaseName(bool isRunMode) => DefaultDatabaseName;
 
     /// <summary>
     /// Get the database port to use. Reads PG env vars first, then registry on Windows, then default.
