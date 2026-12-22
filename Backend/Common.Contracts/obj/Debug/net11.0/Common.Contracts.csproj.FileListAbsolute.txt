@@ -1,0 +1,13 @@
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\bin\Debug\net11.0\Common.Contracts.deps.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\bin\Debug\net11.0\Common.Contracts.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\bin\Debug\net11.0\Common.Contracts.pdb
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.Contracts.AssemblyInfoInputs.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.Contracts.AssemblyInfo.cs
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.Contracts.sourcelink.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.Contracts.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\refint\Common.Contracts.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.Contracts.pdb
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\ref\Common.Contracts.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Common.Contracts\obj\Debug\net11.0\Common.C.CF0259D5.Up2Date

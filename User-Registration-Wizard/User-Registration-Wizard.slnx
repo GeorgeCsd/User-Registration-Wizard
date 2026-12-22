@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../aspire/AspireHost.csproj" />
+  <Project Path="../Backend/Common.Contracts/Common.Contracts.csproj" />
+  <Project Path="../Backend/Persistence/Persistence.csproj" />
+  <Project Path="../Backend/UserRegistrationsWizard.Server/UserRegistrationsWizard.Server.csproj" />
+  <Project Path="../Backend/UserRegistrationsWizard.Service/UserRegistrationsWizard.Service.csproj" />
+</Solution>

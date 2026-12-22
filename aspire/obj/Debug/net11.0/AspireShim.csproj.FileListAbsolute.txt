@@ -1,0 +1,13 @@
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\bin\Debug\net11.0\AspireShim.deps.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\bin\Debug\net11.0\AspireShim.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\bin\Debug\net11.0\AspireShim.pdb
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.AssemblyInfoInputs.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.AssemblyInfo.cs
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.csproj.CoreCompileInputs.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.sourcelink.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\refint\AspireShim.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.pdb
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\ref\AspireShim.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\aspire\obj\Debug\net11.0\AspireShim.csproj.Up2Date

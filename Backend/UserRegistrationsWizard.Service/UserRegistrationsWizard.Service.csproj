@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Reference the moved Persistence project for DbContext and models if needed -->
+    <ProjectReference Include="..\Persistence\Persistence.csproj" Condition="Exists('..\\Persistence\\Persistence.csproj')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Ensure hosting and logging packages are available for Worker SDK -->
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Console" Version="11.0.1" />
+  </ItemGroup>
+
+</Project>

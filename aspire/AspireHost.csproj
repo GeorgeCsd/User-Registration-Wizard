@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Aspire is primarily CLI-driven; include this project as a host model file for the Aspire CLI. -->
+    <ProjectReference Include="AspireShim.csproj" />
+  </ItemGroup>
+
+  <!-- Exclude AspireShim source files from this project's implicit Compile items.
+       The AspireShim project is referenced as a ProjectReference and its sources
+       should not be compiled into AspireHost directly (causes duplicate type errors). -->
+  <ItemGroup>
+    <Compile Remove="AspireShim\**\*.cs" />
+  </ItemGroup>
+
+</Project>

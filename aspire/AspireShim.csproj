@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Include shared helpers located in ../Helpers -->
+    <Compile Include="..\Helpers\**\*.cs" />
+  </ItemGroup>
+
+  <!-- Keep host-only entrypoint and orchestration types out of the shim library. -->
+  <ItemGroup>
+    <Compile Remove="AppHost.cs" />
+    <Compile Remove="Aspire.cs" />
+  </ItemGroup>
+
+</Project>
