@@ -212,7 +212,7 @@ namespace Aspire
                 try
                 {
                     // Start Postgres container
-                    var startCmd = $"run -d --rm --name aspire_postgres -e POSTGRES_PASSWORD=password -e POSTGRES_USER=user -e POSTGRES_DB={dbName} -p {dbPort}:5432 postgres:15";
+                    var startCmd = $"run -d --rm --name aspire_postgres -e POSTGRES_PASSWORD=password -e POSTGRES_USER=user -e POSTGRES_DB={dbName} -p {dbPort}:5432 postgres:19";
                     RunDocker(startCmd);
 
                     // Start PgAdmin if requested by builder

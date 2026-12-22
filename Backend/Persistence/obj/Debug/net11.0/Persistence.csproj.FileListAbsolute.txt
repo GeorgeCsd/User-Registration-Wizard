@@ -1,0 +1,17 @@
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\bin\Debug\net11.0\Persistence.deps.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\bin\Debug\net11.0\Persistence.runtimeconfig.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\bin\Debug\net11.0\Persistence.runtimeconfig.dev.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\bin\Debug\net11.0\Persistence.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\bin\Debug\net11.0\Persistence.pdb
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.csproj.AssemblyReference.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.AssemblyInfoInputs.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.AssemblyInfo.cs
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.csproj.CoreCompileInputs.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.sourcelink.json
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\refint\Persistence.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.pdb
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persistence.genruntimeconfig.cache
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\ref\Persistence.dll
+C:\Users\giorg\source\repos\GeorgeCsd\User-Registration-Wizard\Backend\Persistence\obj\Debug\net11.0\Persiste.61C28332.Up2Date
